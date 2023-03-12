@@ -1,4 +1,4 @@
-Author: Fiona Wang
+Author: Silke Beck, Tim Forsyth, Pia M. Kohler, Myanna Lahsen, and Martin Mahony
 
 Introduction
 
